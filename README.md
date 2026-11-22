@@ -3,7 +3,7 @@
 - App Android en Kotlin que muestra todos los números primos menores que un número introducido por el usuario.
 - Ejercicio 2 de la **Unidad 1 (Introducción a Android)** del módulo *Programación Multimedia y Dispositivos Móviles* (PMDM), 2.º DAM.
 
-<img width="367" height="745" alt="Prueba-100" src="https://github.com/user-attachments/assets/9c58667a-6d01-43ec-873a-0963108caee3" />
+<img width="342" height="428" alt="Captura de pantalla 2026-11-22 a las 20 28 19" src="https://github.com/user-attachments/assets/354b9448-078b-4a11-8e3a-31e333bf43e3" />
 
 
 ---
@@ -109,6 +109,42 @@ Salida:   Los 10 números primos menores que 30 son: 2, 3, 5, 7, 11, 13, 17, 19,
 ```
 <img width="368" height="740" alt="Prueba-30" src="https://github.com/user-attachments/assets/34ed2de7-f164-41ac-a6a9-fd3b723b3425" />
 
+## 📸 Pruebas de funcionamiento
+
+Capturas de la app en el emulador **Pixel 6 (API 35)** con distintas entradas: casos correctos, casos límite y errores de validación. En todos los casos la app muestra un mensaje y sigue funcionando, sin cerrarse.
+
+### ✅ Casos correctos
+
+| 🔟 Número pequeño | 💯 Número medio | 📜 Lista larga |
+| :---: | :---: | :---: |
+| <img width="339" height="532" alt="Captura de pantalla 2026-11-22 a las 20 15 19" src="https://github.com/user-attachments/assets/d171a0c6-7724-4687-9b2c-eb8d99bff522" /> | <img width="341" height="528" alt="Captura de pantalla 2026-11-22 a las 20 16 29" src="https://github.com/user-attachments/assets/da914899-2f03-436f-805d-054dce047d27" /> | <img width="342" height="525" alt="Captura de pantalla 2026-11-22 a las 20 17 35" src="https://github.com/user-attachments/assets/04d0e93f-1aa6-458a-897f-9a4ede6c5258" /> |
+| Entrada: `10` | Entrada: `100` | Entrada: `100000` |
+| 4 primos: 2, 3, 5, 7 | 25 primos, del 2 al 97 | 9 592 primos; la lista se desplaza con el dedo |
+
+### 🔎 Casos límite
+
+| 2️⃣ Sin primos | 3️⃣ Un solo primo | ␣ Espacios alrededor |
+| :---: | :---: | :---: |
+| <img width="341" height="524" alt="Captura de pantalla 2026-11-22 a las 20 19 21" src="https://github.com/user-attachments/assets/c91cbe28-3a1e-477e-9d24-0e744bf112c4" /> | <img width="341" height="499" alt="Captura de pantalla 2026-11-22 a las 20 20 09" src="https://github.com/user-attachments/assets/932781b0-addf-4385-af34-21e3037002f1" /> | <img width="342" height="488" alt="Captura de pantalla 2026-11-22 a las 20 21 51" src="https://github.com/user-attachments/assets/736fe80d-aee6-43c0-bd86-8466639d6bd8" /> |
+| Entrada: `2` | Entrada: `3` | Entrada: `  10  ` |
+| No hay primos menores que 2 | Solo el 2 (mensaje en singular) | Se ignoran los espacios y funciona como `10` |
+
+### ⚠️ Errores de validación
+
+| 🫙 Campo vacío | 🔤 Texto | 🔢 Decimal |
+| :---: | :---: | :---: |
+| <img width="341" height="488" alt="Captura de pantalla 2026-11-22 a las 20 23 28" src="https://github.com/user-attachments/assets/fca13a8d-ca7f-4beb-a706-767cf4626d16" /> |  <img width="341" height="473" alt="Captura de pantalla 2026-11-22 a las 20 24 00" src="https://github.com/user-attachments/assets/a36f2185-6ad8-4389-97d6-859860425b0b" /> | <img width="342" height="485" alt="Captura de pantalla 2026-11-22 a las 20 24 35" src="https://github.com/user-attachments/assets/78b377aa-3d8c-4d6e-a39b-56424c8f8b57" /> |
+| Entrada: *(nada)* | Entrada: `hola` | Entrada: `8.5` |
+| Pide que se introduzca un número | Avisa de que no es un número entero | Avisa de que no es un número entero |
+
+| ➖ Negativo | 0️⃣ Cero |
+| :---: | :---: |
+| <img width="342" height="470" alt="Captura de pantalla 2026-11-22 a las 20 26 01" src="https://github.com/user-attachments/assets/cdacb9ee-ffef-4e02-8ac9-2f9bd1320303" /> | <img width="341" height="472" alt="Captura de pantalla 2026-11-22 a las 20 26 36" src="https://github.com/user-attachments/assets/356c1595-9a5d-40b2-8e95-24570939f172" /> | 
+| Entrada: `-8` | Entrada: `0` |
+| Avisa de que debe ser positivo | Avisa de que debe ser positivo |
+
+
+----
 
 ## 🛠️ Instalación y ejecución
 
