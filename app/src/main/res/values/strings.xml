@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">NumPrimosMenores</string>
+
+    <string name="titulo">Generador Números primos</string>
+    <string name="descripcion_imagen">Mascota Android pensando</string>
+    <string name="numero_introducido">Introduce un número positivo</string>
+    <string name="boton_calcular">Calcular primos</string>
+    <string name="resultado">Aquí aparecerán los números primos: </string>
+</resources>
